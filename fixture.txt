@@ -1,0 +1,104 @@
+1|Grupo A - 11/06|México|-|Sudáfrica|-|Pendiente
+2|Grupo A - 11/06|Corea del Sur|-|UEFA 4|-|Pendiente
+3|Grupo A - 18/06|UEFA 4|-|Sudáfrica|-|Pendiente
+4|Grupo A - 18/06|México|5|Corea del Sur|2|Jugado
+5|Grupo A - 24/06|UEFA 4|-|Corea del Sur|-|Pendiente
+6|Grupo A - 24/06|Sudáfrica|-|México|-|Pendiente
+7|Grupo B - 12/06|Canadá|-|UEFA 1|-|Pendiente
+8|Grupo B - 13/06|Qatar|-|Suiza|-|Pendiente
+9|Grupo B - 18/06|Suiza|-|UEFA 1|-|Pendiente
+10|Grupo B - 18/06|Canadá|-|Qatar|-|Pendiente
+11|Grupo B - 24/06|Suiza|-|Canadá|-|Pendiente
+12|Grupo B - 24/06|UEFA 1|-|Qatar|-|Pendiente
+13|Grupo C - 13/06|Brasil|-|Marruecos|-|Pendiente
+14|Grupo C - 13/06|Haití|-|Escocia|-|Pendiente
+15|Grupo C - 19/06|Brasil|-|Haití|-|Pendiente
+16|Grupo C - 19/06|Escocia|-|Marruecos|-|Pendiente
+17|Grupo C - 24/06|Escocia|-|Brasil|-|Pendiente
+18|Grupo C - 24/06|Marruecos|-|Haití|-|Pendiente
+19|Grupo D - 12/06|Estados Unidos|-|Paraguay|-|Pendiente
+20|Grupo D - 13/06|Australia|-|UEFA 3|-|Pendiente
+21|Grupo D - 19/06|Estados Unidos|-|Australia|-|Pendiente
+22|Grupo D - 19/06|UEFA 3|-|Paraguay|-|Pendiente
+23|Grupo D - 25/06|Paraguay|-|Australia|-|Pendiente
+24|Grupo D - 25/06|UEFA 3|-|Estados Unidos|-|Pendiente
+25|Grupo E - 14/06|Alemania|-|Curazao|-|Pendiente
+26|Grupo E - 14/06|Costa de Marfil|-|Ecuador|-|Pendiente
+27|Grupo E - 20/06|Alemania|-|Costa de Marfil|-|Pendiente
+28|Grupo E - 20/06|Ecuador|-|Curazao|-|Pendiente
+29|Grupo E - 25/06|Ecuador|-|Alemania|-|Pendiente
+30|Grupo E - 25/06|Curazao|-|Costa de Marfil|-|Pendiente
+31|Grupo F - 14/06|Países Bajos|-|Japón|-|Pendiente
+32|Grupo F - 14/06|UEFA 2|-|Túnez|-|Pendiente
+33|Grupo F - 20/06|Países Bajos|-|UEFA 2|-|Pendiente
+34|Grupo F - 20/06|Túnez|-|Japón|-|Pendiente
+35|Grupo F - 25/06|Túnez|-|Países Bajos|-|Pendiente
+36|Grupo F - 25/06|Japón|-|UEFA 2|-|Pendiente
+37|Grupo G - 15/06|Bélgica|-|Egipto|-|Pendiente
+38|Grupo G - 15/06|Irán|-|Nueva Zelanda|-|Pendiente
+39|Grupo G - 21/06|Bélgica|-|Irán|-|Pendiente
+40|Grupo G - 21/06|Nueva Zelanda|-|Egipto|-|Pendiente
+41|Grupo G - 26/06|Nueva Zelanda|-|Bélgica|-|Pendiente
+42|Grupo G - 26/06|Egipto|-|Irán|-|Pendiente
+43|Grupo H - 15/06|España|-|Cabo Verde|-|Pendiente
+44|Grupo H - 15/06|Arabia Saudita|-|Uruguay|-|Pendiente
+45|Grupo H - 21/06|España|-|Arabia Saudita|-|Pendiente
+46|Grupo H - 21/06|Uruguay|-|Cabo Verde|-|Pendiente
+47|Grupo H - 26/06|Uruguay|-|España|-|Pendiente
+48|Grupo H - 26/06|Cabo Verde|-|Arabia Saudita|-|Pendiente
+49|Grupo I - 16/06|Francia|-|Senegal|-|Pendiente
+50|Grupo I - 16/06|FIFA 2|-|Noruega|-|Pendiente
+51|Grupo I - 22/06|Francia|-|FIFA 2|-|Pendiente
+52|Grupo I - 22/06|Noruega|-|Senegal|-|Pendiente
+53|Grupo I - 26/06|Noruega|-|Francia|-|Pendiente
+54|Grupo I - 26/06|Senegal|-|FIFA 2|-|Pendiente
+55|Grupo J - 16/06|Argentina|-|Argelia|-|Pendiente
+56|Grupo J - 16/06|Austria|-|Jordania|-|Pendiente
+57|Grupo J - 22/06|Argentina|-|Austria|-|Pendiente
+58|Grupo J - 22/06|Jordania|-|Argelia|-|Pendiente
+59|Grupo J - 27/06|Jordania|-|Argentina|-|Pendiente
+60|Grupo J - 27/06|Argelia|-|Austria|-|Pendiente
+61|Grupo K - 17/06|Portugal|-|FIFA 1|-|Pendiente
+62|Grupo K - 17/06|Uzbekistán|-|Colombia|-|Pendiente
+63|Grupo K - 23/06|Portugal|-|Uzbekistán|-|Pendiente
+64|Grupo K - 23/06|Colombia|-|FIFA 1|-|Pendiente
+65|Grupo K - 27/06|Colombia|-|Portugal|-|Pendiente
+66|Grupo K - 27/06|FIFA 1|-|Uzbekistán|-|Pendiente
+67|Grupo L - 17/06|Inglaterra|-|Croacia|-|Pendiente
+68|Grupo L - 17/06|Ghana|-|Panamá|-|Pendiente
+69|Grupo L - 23/06|Inglaterra|-|Ghana|-|Pendiente
+70|Grupo L - 23/06|Panamá|-|Croacia|-|Pendiente
+71|Grupo L - 27/06|Panamá|-|Inglaterra|-|Pendiente
+72|Grupo L - 27/06|Croacia|-|Ghana|-|Pendiente
+73|16avos - Dom 28/06|2A|-|2B|-|Pendiente
+74|16avos - Lun 29/06|1E|-|3°A/B/C/D/E|-|Pendiente
+75|16avos - Lun 29/06|1F|-|2C|-|Pendiente
+76|16avos - Lun 29/06|1C|-|2F|-|Pendiente
+77|16avos - Mar 30/06|1I|-|3°C/D/F/G/H|-|Pendiente
+78|16avos - Mar 30/06|2E|-|2I|-|Pendiente
+79|16avos - Mar 30/06|1A|-|3°B/C/E/F/I|-|Pendiente
+80|16avos - Mie 01/07|1L|-|3°E/F/G/I/J|-|Pendiente
+81|16avos - Mie 01/07|1D|-|3°F/G/H/I/J/K|-|Pendiente
+82|16avos - Mie 01/07|1G|-|3°G/H/I/J/K/L|-|Pendiente
+83|16avos - Jue 02/07|2K|-|2L|-|Pendiente
+84|16avos - Jue 02/07|1H|-|2J|-|Pendiente
+85|16avos - Jue 02/07|1B|-|3°A/B/C/D/F/G|-|Pendiente
+86|16avos - Vie 03/07|1J|-|2H|-|Pendiente
+87|16avos - Vie 03/07|1K|-|3°I/J/K/L/A/B|-|Pendiente
+88|16avos - Vie 03/07|2D|-|2G|-|Pendiente
+89|Octavos - Sab 04/07|Ganador 74|-|Ganador 77|-|Pendiente
+90|Octavos - Sab 04/07|Ganador 73|-|Ganador 75|-|Pendiente
+91|Octavos - Dom 05/07|Ganador 76|-|Ganador 78|-|Pendiente
+92|Octavos - Dom 05/07|Ganador 79|-|Ganador 80|-|Pendiente
+93|Octavos - Lun 06/07|Ganador 83|-|Ganador 84|-|Pendiente
+94|Octavos - Lun 06/07|Ganador 81|-|Ganador 82|-|Pendiente
+95|Octavos - Mar 07/07|Ganador 86|-|Ganador 88|-|Pendiente
+96|Octavos - Mar 07/07|Ganador 85|-|Ganador 87|-|Pendiente
+97|Cuartos - Jue 09/07|Ganador 89|-|Ganador 90|-|Pendiente
+98|Cuartos - Vie 10/07|Ganador 93|-|Ganador 94|-|Pendiente
+99|Cuartos - Sab 11/07|Ganador 91|-|Ganador 92|-|Pendiente
+100|Cuartos - Sab 11/07|Ganador 95|-|Ganador 96|-|Pendiente
+101|Semifinal - Mar 14/07|Ganador 97|-|Ganador 98|-|Pendiente
+102|Semifinal - Mie 15/07|Ganador 99|-|Ganador 100|-|Pendiente
+103|3er Puesto - Sab 18/07|Perdedor 101|-|Perdedor 102|-|Pendiente
+104|Final - Dom 19/07|Ganador 101|-|Ganador 102|-|Pendiente
